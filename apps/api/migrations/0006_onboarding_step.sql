@@ -1,0 +1,3 @@
+-- Onboarding step column is already in 0000_init.sql
+-- This migration is kept for compatibility with existing databases
+-- No action needed for fresh installs
