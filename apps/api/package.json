@@ -1,0 +1,32 @@
+{
+	"name": "api",
+	"type": "module",
+	"version": "0.0.1",
+	"private": true,
+	"scripts": {
+		"dev": "wrangler dev",
+		"deploy": "wrangler deploy",
+		"build": "wrangler build",
+		"check-types": "tsc --noEmit",
+		"db:migrate:local": "wrangler d1 execute boost-auth-db --local --file=migrations/0000_init.sql",
+		"db:migrate:remote": "wrangler d1 execute boost-auth-db --remote --file=migrations/0000_init.sql",
+		"db:query:local": "wrangler d1 execute boost-auth-db --local"
+	},
+	"dependencies": {
+		"@ai-sdk/openai": "^3.0.10",
+		"@better-auth/passkey": "^1.4.13",
+		"@openrouter/ai-sdk-provider": "^1.5.4",
+		"ai": "^6.0.35",
+		"better-auth": "^1.4.13",
+		"drizzle-orm": "^0.45.1",
+		"@elevenlabs/elevenlabs-js": "^2.31.0",
+		"hono": "^4.11.4",
+		"resend": "^6.7.0",
+		"zod": "^3.22.4"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "^4.20250220.0",
+		"drizzle-kit": "^0.31.8",
+		"typescript": "^5"
+	}
+}

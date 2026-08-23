@@ -1,0 +1,56 @@
+# Boost API Environment Variables
+# Copy this file to .dev.vars and fill in your values
+
+# ============================================
+# AUTHENTICATION (Required)
+# ============================================
+
+# Secret key for signing sessions and tokens
+# Generate with: openssl rand -base64 48
+BETTER_AUTH_SECRET=your-secret-key-at-least-32-characters
+
+# API base URL
+BETTER_AUTH_URL=http://localhost:8787
+
+# Frontend URL for CORS and redirects
+FRONTEND_URL=http://localhost:3000
+
+# ============================================
+# AI / LLM (Required for chat features)
+# ============================================
+
+# OpenRouter API key
+# Get from: https://openrouter.ai/keys
+OPENROUTER_API_KEY=sk-or-v1-your-openrouter-key
+
+# ============================================
+# EMAIL (Optional)
+# ============================================
+
+# Resend API key for sending emails
+# Get from: https://resend.com/api-keys
+RESEND_API_KEY=re_your-resend-key
+
+# ============================================
+# VOICE (Optional)
+# ============================================
+
+# ElevenLabs API key
+# Get from: https://elevenlabs.io (Profile > API Keys)
+ELEVENLABS_API_KEY=sk_your-elevenlabs-key
+
+# ElevenLabs Conversational AI agent ID
+# Get from: https://elevenlabs.io/conversational-ai
+ELEVENLABS_AGENT_ID=agent_your-agent-id
+
+# Bearer token for voice agent authentication
+# Generate with: openssl rand -hex 32
+VOICE_LLM_API_KEY=your-voice-llm-api-key
+
+# ============================================
+# TRANSIT (Optional)
+# ============================================
+
+# Google Maps API key (with Directions API enabled)
+# Get from: https://console.cloud.google.com/apis/credentials
+GOOGLE_MAPS_API_KEY=AIzaSy-your-google-maps-key

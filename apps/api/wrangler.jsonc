@@ -1,0 +1,58 @@
+{
+	"name": "boost-api",
+	"main": "src/index.ts",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"compatibility_date": "2024-09-23",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "boost-auth-db",
+			"database_id": "ad88d254-e2d1-43b2-a715-8e6645af36b3"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "DOCUMENTS_BUCKET",
+			"bucket_name": "boost-documents"
+		}
+	],
+	"vectorize": [
+		{
+			"binding": "VECTORIZE_INDEX",
+			"index_name": "fredericton-docs",
+			"remote": true
+		}
+	],
+	"vars": {
+		"BETTER_AUTH_URL": "https://boost-api.bdcom.workers.dev",
+		"BETTER_AUTH_SECRET": "dev-secret-key-change-in-production",
+		"FRONTEND_URL": "https://boost-web-ruddy.vercel.app",
+		"ELEVENLABS_AGENT_ID": "agent_7501kf38zb89fk3va9sbc0stb2f1",
+		"TWILIO_PHONE_NUMBER": "+15063009838"
+	},
+	"env": {
+		"development": {
+			"name": "boost-api-dev",
+			"routes": [
+				{
+					"pattern": "api-dev.example.com/*",
+					"zone_id": ""
+				}
+			]
+		},
+		"production": {
+			"name": "boost-api",
+			"routes": [
+				{
+					"pattern": "api.example.com/*",
+					"zone_id": ""
+				}
+			]
+		}
+	},
+	"triggers": {
+		"crons": []
+	}
+}
